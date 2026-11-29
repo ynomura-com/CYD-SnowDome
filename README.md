@@ -62,5 +62,9 @@ SD が無い/未選択のときは `include/bg_image.h` の内蔵画像を使用
        tools/img2header.sh photo.jpg include/bg_image.h 80
    [JPEG品質 1-100] は、省略すると `85` 
 ```
+## ライセンス
+
+[MIT License](./LICENSE) のもとで公開しています。
+
 - 画面(320x240)を隠すように拡大し、はみ出す部分は中央でトリミングします。
 
